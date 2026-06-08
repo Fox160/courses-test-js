@@ -1,0 +1,30 @@
+@use "variables" as *;
+
+@function fluid($min, $max, $min-vw: $layout-min, $max-vw: $layout-max) {
+  $preferred: calc(
+    #{$min}px + (#{$max} - #{$min}) *
+      ((100vw - #{$min-vw}px) / (#{$max-vw} - #{$min-vw}))
+  );
+
+  @if $max < $min {
+    @return clamp(#{$max}px, $preferred, #{$min}px);
+  }
+
+  @return clamp(#{$min}px, $preferred, #{$max}px);
+}
+
+@mixin card-shadow {
+  box-shadow:
+    0 4px 4px -4px rgba($color-text, 0.03),
+    0 12px 10px -6px rgba($color-text-muted, 0.04),
+    0 30px 24px -10px rgba($color-text-muted, 0.05),
+    0 80px 60px -20px rgba($color-text-muted, 0.08);
+}
+
+@mixin card-shadow-hover {
+  box-shadow:
+    0 4px 4px -4px rgba($color-text, 0.05),
+    0 12px 10px -6px rgba($color-text-muted, 0.08),
+    0 30px 24px -10px rgba($color-text-muted, 0.1),
+    0 80px 60px -20px rgba($color-text-muted, 0.16);
+}

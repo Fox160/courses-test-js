@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our online courses</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="public/css/main.css" />
+  </head>
+  <body class="page">
+    <div class="page__decor page__decor--dots" aria-hidden="true">
+      <img
+        src="public/images/dots.svg"
+        alt=""
+        width="163"
+        height="177"
+      />
+    </div>
+    <div class="page__decor page__decor--rings" aria-hidden="true">
+      <img
+        src="public/images/rings.svg"
+        alt=""
+        width="83"
+        height="44"
+      />
+    </div>
+    <div class="page__decor page__decor--chevrons" aria-hidden="true">
+      <img
+        src="public/images/chevrons.svg"
+        alt=""
+        width="85"
+        height="85"
+      />
+    </div>
+
+    <div class="page__container">
+      <header class="header">
+        <p class="header__subtitle">Enjoy your studying!</p>
+        <h1 class="header__title">Our online courses</h1>
+      </header>
+
+      <div class="controls">
+        <nav class="tabs" aria-label="Course categories">
+          <ul class="tabs__list"></ul>
+        </nav>
+
+        <form role="search" class="search">
+          <input
+            class="search__input"
+            type="search"
+            placeholder="Search course..."
+            aria-label="Search course"
+            autocomplete="off"
+            name="course"
+          />
+          <button
+            class="search__clear"
+            type="button"
+            aria-label="Clear search"
+            hidden
+          >
+            <img
+              src="public/images/cross.svg"
+              alt=""
+              loading="lazy"
+              width="16"
+              height="16"
+            />
+          </button>
+          <img
+            src="public/images/search.svg"
+            alt=""
+            aria-hidden="true"
+            class="search__icon"
+            width="16"
+            height="16"
+          />
+        </form>
+      </div>
+
+      <main class="courses" aria-live="polite"></main>
+
+      <div class="load-more">
+        <button class="load-more__button" type="button">
+          <img
+            src="public/images/load-more.svg"
+            alt=""
+            loading="lazy"
+            class="load-more__icon"
+            width="24"
+            height="24"
+          />
+          <span class="load-more__text">Load more</span>
+        </button>
+      </div>
+    </div>
+
+    <script type="module" src="src/js/main.js"></script>
+  </body>
+</html>

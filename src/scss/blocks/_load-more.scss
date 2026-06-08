@@ -1,0 +1,50 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.load-more {
+  display: flex;
+  justify-content: center;
+  padding-bottom: fluid(40, 80);
+}
+
+.load-more__button {
+  display: inline-flex;
+  align-items: center;
+  gap: fluid(12, 16);
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-family: inherit;
+  transition: opacity 0.2s ease;
+
+  &:hover {
+    opacity: 0.75;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-accent;
+    outline-offset: 4px;
+  }
+
+  &:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+}
+
+.load-more__icon {
+  width: fluid(20, 24);
+  height: fluid(20, 24);
+}
+
+.load-more__text {
+  font-size: fluid(14, 16);
+  font-weight: 700;
+  line-height: 1.6;
+  color: $color-text-button;
+}
+
+.load-more--hidden {
+  display: none;
+}

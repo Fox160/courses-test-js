@@ -1,0 +1,94 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.course-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border: 1px solid $color-border;
+  border-radius: 4px;
+  background-color: $color-white;
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+  @include card-shadow;
+
+  &:hover {
+    @include card-shadow-hover;
+  }
+}
+
+.course-card__image {
+  width: 100%;
+  aspect-ratio: 390 / 240;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.course-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: fluid(14, 20);
+  padding: fluid(16, 24);
+}
+
+.course-card__badge {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  padding: 1px fluid(6, 8);
+  border-radius: 4px;
+  font-size: fluid(12, 14);
+  line-height: 1.5;
+  color: $color-white;
+
+  &--marketing {
+    background-color: $color-success;
+  }
+
+  &--management,
+  &--development {
+    background-color: $color-info;
+  }
+
+  &--hr {
+    background-color: $color-warning;
+  }
+
+  &--design {
+    background-color: $color-pink;
+  }
+}
+
+.course-card__title {
+  margin: 0;
+  font-size: fluid(16, 20);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.course-card__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: fluid(6, 8);
+}
+
+.course-card__price {
+  font-size: fluid(16, 18);
+  font-weight: 700;
+  line-height: 1.5;
+  color: $color-price;
+}
+
+.course-card__divider {
+  width: 1px;
+  height: fluid(14, 16);
+  background-color: $color-text-secondary;
+}
+
+.course-card__author {
+  font-size: fluid(16, 18);
+  line-height: 1.5;
+  color: $color-text-secondary;
+}

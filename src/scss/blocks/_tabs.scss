@@ -1,0 +1,65 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.tabs {
+  flex: 1 1 fluid(280, 815);
+  min-width: 0;
+}
+
+.tabs__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: fluid(8, 12);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: fluid(8, 10) fluid(14, 20);
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: transparent;
+  cursor: pointer;
+  font-family: inherit;
+  transition:
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.tab__label {
+  display: flex;
+  font-size: fluid(14, 16);
+  font-weight: 700;
+  line-height: 1.6;
+  color: $color-text-muted;
+  white-space: nowrap;
+}
+
+.tab__count {
+  font-size: 0.625em;
+  font-weight: 900;
+  line-height: 1.5;
+  vertical-align: super;
+  margin-left: 0.4em;
+}
+
+.tab--active {
+  border-color: $color-accent;
+
+  .tab__label {
+    color: $color-accent;
+  }
+}
+
+.tab:hover:not(.tab--active) .tab__label {
+  color: $color-accent;
+}
+
+.tab:focus-visible {
+  outline: 2px solid $color-accent;
+  outline-offset: 2px;
+}

@@ -1,0 +1,13 @@
+{
+  "name": "course-test-js",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "sass src/scss/main.scss public/css/main.css --style=compressed",
+    "dev": "sass --watch src/scss/main.scss public/css/main.css",
+    "start": "npx serve ."
+  },
+  "devDependencies": {
+    "sass": "^1.77.0"
+  }
+}
