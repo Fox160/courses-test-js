@@ -30,12 +30,3 @@ npm run build
 ```
 
 Compiles SCSS to `public/css/main.css`.
-
-## Deploy on Vercel
-
-1. Push the repository to GitHub
-2. Import the project in [Vercel](https://vercel.com)
-3. Vercel will use `npm run build` from `vercel.json`
-4. Deploy
-
-The site is a static project — no server runtime required.
